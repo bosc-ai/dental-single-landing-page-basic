@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Best Smile Starts Here | Premium Dental Care</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <div class="logo">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C8.5 2 6 4.5 6 8C6 11.5 8.5 13 12 16C15.5 13 18 11.5 18 8C18 4.5 15.5 2 12 2Z" stroke="currentColor" stroke-width="2"/>
+            <path d="M12 16C12 16 14 18.5 14 20C14 21.1046 13.1046 22 12 22C10.8954 22 10 21.1046 10 20C10 18.5 12 16 12 16Z" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          <span>DentalCare</span>
+        </div>
+        <a href="#lead-form" class="btn btn-primary">Book My Free Consultation &rarr;</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-bg">
+        <img src="/hero_clinic.png" alt="Modern Dental Clinic" fetchpriority="high" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">Your best smile starts here.</h1>
+          <p class="hero-subtitle">Expert dental care, pain-free guarantee.</p>
+          <ul class="trust-signals">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              No waiting — same-week appointments
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              All major insurance plans accepted
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Painless procedures & sedation options
+            </li>
+          </ul>
+        </div>
+        
+        <div class="hero-form-wrapper" id="lead-form">
+          <div class="glass-panel form-panel">
+            <h2>Claim Your Free Consultation</h2>
+            <p>Fill out the form to secure your spot.</p>
+            <form id="primary-form" class="lead-form">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" required placeholder="John Doe">
+              </div>
+              <div class="form-group">
+                <label for="phone">Mobile Number *</label>
+                <input type="tel" id="phone" required placeholder="+91 98765 43210">
+              </div>
+              <div class="form-group">
+                <label for="treatment">Treatment Interest *</label>
+                <select id="treatment" required>
+                  <option value="" disabled selected>Select an option</option>
+                  <option value="implants">Dental Implants</option>
+                  <option value="veneers">Smile Makeover / Veneers</option>
+                  <option value="aligners">Invisible Aligners / Braces</option>
+                  <option value="whitening">Teeth Whitening</option>
+                  <option value="root-canal">Pain-Free Root Canal</option>
+                  <option value="kids">Kids' Dentistry</option>
+                  <option value="general">General Dentistry</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address (Optional)</label>
+                <input type="email" id="email" placeholder="john@example.com">
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Book My Free Consultation &rarr;</button>
+              <p class="privacy-note">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                Your details are 100% private. We will never share or spam you.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Stats Strip -->
+    <section class="stats-strip">
+      <div class="container stats-container">
+        <div class="stat-item">
+          <span class="stat-number" data-count="15" data-suffix="+">0+</span>
+          <span class="stat-label">Years Open</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="10" data-suffix="k+">0k+</span>
+          <span class="stat-label">Patients Served</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="4.9" data-suffix="/5" data-decimal="true">0.0/5</span>
+          <span class="stat-label">Google Rating</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="8" data-suffix="">0</span>
+          <span class="stat-label">Specialists</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Expertise</h2>
+          <p>Advanced treatments tailored for your perfect smile.</p>
+        </div>
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <a href="#lead-form" class="service-card">
+            <div class="service-icon">✨</div>
+            <h3>Smile Makeover / Veneers</h3>
+            <p>Transform your smile with custom porcelain veneers.</p>
+          </a>
+          <!-- Card 2 -->
+          <a href="#lead-form" class="service-card">
+            <div class="service-icon">🦷</div>
+            <h3>Dental Implants</h3>
+            <p>Permanent, natural-looking replacements for missing teeth.</p>
+          </a>
+          <!-- Card 3 -->
+          <a href="#lead-form" class="service-card">
+            <div class="service-icon">😁</div>
+            <h3>Invisible Aligners / Braces</h3>
+            <p>Straighten your teeth discreetly and comfortably.</p>
+          </a>
+          <!-- Card 4 -->
+          <a href="#lead-form" class="service-card">
+            <div class="service-icon">💎</div>
+            <h3>Teeth Whitening</h3>
+            <p>Get a noticeably brighter smile in just one session.</p>
+          </a>
+          <!-- Card 5 -->
+          <a href="#lead-form" class="service-card">
+            <div class="service-icon">🛡️</div>
+            <h3>Pain-Free Root Canal</h3>
+            <p>Advanced endodontic care to save your natural teeth.</p>
+          </a>
+          <!-- Card 6 -->
+          <a href="#lead-form" class="service-card">
+            <div class="service-icon">🎈</div>
+            <h3>Kids' Dentistry</h3>
+            <p>Gentle and fun dental care for your little ones.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us section">
+      <div class="container">
+        <div class="why-us-content">
+          <div class="why-us-text">
+            <h2>Why Choose Us?</h2>
+            <p class="section-subtitle">We put your comfort and results first.</p>
+            
+            <ul class="objections-list">
+              <li>
+                <div class="icon-box">😌</div>
+                <div>
+                  <h4>Painless Procedures</h4>
+                  <p>Gentle techniques with advanced sedation options.</p>
+                </div>
+              </li>
+              <li>
+                <div class="icon-box">💳</div>
+                <div>
+                  <h4>Transparent Pricing</h4>
+                  <p>No hidden fees. 0% EMI financing available.</p>
+                </div>
+              </li>
+              <li>
+                <div class="icon-box">⏱️</div>
+                <div>
+                  <h4>Zero Wait Times</h4>
+                  <p>Same-day emergency care and prompt online booking.</p>
+                </div>
+              </li>
+              <li>
+                <div class="icon-box">⭐</div>
+                <div>
+                  <h4>Trusted Expertise</h4>
+                  <p>Top-rated by Google, highly qualified specialists.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          
+          <div class="doctor-profile glass-panel">
+            <img src="/doctor_headshot.png" alt="Dr. Sarah Jenkins" class="doctor-img" loading="lazy" />
+            <div class="doctor-info">
+              <h3>Dr. Sarah Jenkins</h3>
+              <p class="specialty">Lead Prosthodontist</p>
+              <p class="experience">15+ Years Experience</p>
+              <div class="credentials">
+                BDS, MDS (Prosthodontics)<br>
+                Certified Implantologist
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Patient Stories</h2>
+          <p>Real reviews from our amazing patients.</p>
+        </div>
+        <div class="carousel-wrapper">
+          <button class="carousel-btn prev-btn" id="test-prev" aria-label="Previous Testimonial">&larr;</button>
+          <div class="testimonial-carousel" id="testimonial-carousel">
+            <div class="testimonial-card">
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="quote">"I was terrified of the dentist for years, but the team here made my root canal completely painless. I couldn't believe it. Best clinic in the city!"</p>
+              <div class="patient-info">
+                <div class="patient-initial">R</div>
+                <div>
+                  <h4>Rahul S.</h4>
+                  <p>Indiranagar</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="quote">"Got my invisible aligners from them. The 0% EMI made it so affordable. My smile has transformed and my confidence is through the roof."</p>
+              <div class="patient-info">
+                <div class="patient-initial">P</div>
+                <div>
+                  <h4>Priya M.</h4>
+                  <p>Koramangala</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="quote">"Very professional clinic. I walked in with a broken tooth and was treated the same day. Transparent pricing and no up-selling. Highly recommend!"</p>
+              <div class="patient-info">
+                <div class="patient-initial">A</div>
+                <div>
+                  <h4>Amit K.</h4>
+                  <p>Whitefield</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="quote">"The staff is incredibly friendly and welcoming. Dr. Jenkins took the time to explain everything before my implant surgery. Perfect experience."</p>
+              <div class="patient-info">
+                <div class="patient-initial">S</div>
+                <div>
+                  <h4>Sunita D.</h4>
+                  <p>Jayanagar</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="quote">"Brought my 5-year-old here for his first checkup. The kid's dentistry setup is amazing, he didn't even cry! Thank you."</p>
+              <div class="patient-info">
+                <div class="patient-initial">V</div>
+                <div>
+                  <h4>Vikram M.</h4>
+                  <p>HSR Layout</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="quote">"Got my teeth whitened here before my wedding. The results were instant and dazzling. Highly recommend for any aesthetic procedures."</p>
+              <div class="patient-info">
+                <div class="patient-initial">A</div>
+                <div>
+                  <h4>Ananya S.</h4>
+                  <p>Malleswaram</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+              <p class="quote">"I've been to many dentists, but the hygiene and technology here are unmatched. Truly a premium clinic."</p>
+              <div class="patient-info">
+                <div class="patient-initial">K</div>
+                <div>
+                  <h4>Karan V.</h4>
+                  <p>BTM Layout</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-btn next-btn" id="test-next" aria-label="Next Testimonial">&rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA & Footer -->
+    <section class="bottom-cta section">
+      <div class="container bottom-container">
+        <div class="bottom-form-wrapper glass-panel">
+          <h2>Request a Callback</h2>
+          <p>We'll call you back at your preferred time.</p>
+          <form id="secondary-form" class="lead-form simple-form">
+            <div class="form-group">
+              <input type="text" id="cb-name" required placeholder="Full Name *">
+            </div>
+            <div class="form-group">
+              <input type="tel" id="cb-phone" required placeholder="Mobile Number *">
+            </div>
+            <div class="form-row">
+              <div class="form-group half">
+                <select id="cb-time" required>
+                  <option value="" disabled selected>Preferred Time</option>
+                  <option value="morning">Morning (9AM - 12PM)</option>
+                  <option value="afternoon">Afternoon (12PM - 4PM)</option>
+                  <option value="evening">Evening (4PM - 8PM)</option>
+                </select>
+              </div>
+              <div class="form-group half">
+                <select id="cb-treatment">
+                  <option value="" disabled selected>Interest (Opt)</option>
+                  <option value="implants">Implants</option>
+                  <option value="veneers">Veneers</option>
+                  <option value="aligners">Aligners</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Request Callback &rarr;</button>
+          </form>
+        </div>
+        
+        <div class="contact-info">
+          <h2>Get in Touch</h2>
+          <div class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <div>
+              <strong>Clinic Address</strong>
+              <p>123 Smile Avenue, 100ft Road,<br>Indiranagar, Bengaluru 560038</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <div>
+              <strong>Phone Number</strong>
+              <p><a href="tel:+918884406029" style="color: white; text-decoration: underline;">+91 88844 06029</a><br>Call & WhatsApp</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            <div>
+              <strong>Opening Hours</strong>
+              <p>Mon - Sat: 9:00 AM - 8:00 PM<br>Sunday: 10:00 AM - 2:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.ts"></script>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/918884406029" target="_blank" class="whatsapp-float" aria-label="Reach us via WhatsApp">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+      </svg>
+    </a>
+  </body>
+</html>
